@@ -1,23 +1,9 @@
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary 
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Chau Tran Vinh Lam
-// Email           : [contact removed]
-// Created Date    : 2026-09-26
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_apb_uart
+// Description : - UART IP TOP MODULE.
+//               - Integrates with the SoC architecture (16-bit APB Bus).
 
-// Description     : 
-//    - UART IP TOP MODULE (Project FU3).
-//    - Integrates with the FU3 SoC architecture (16-bit APB Bus).
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Update Date   Version   Author   Description
-// 2026-09-26     1.0      LamCTV   Initial creation.
-// 2026-10-26     2.2      LamCTV   Update CSR for Oversampling configuration.
-//------------------------------------------------------------------------------
 import m_vlsit_uart_package::*;
 module m_vlsit_apb_uart (
     //-------------System_Signal-------------

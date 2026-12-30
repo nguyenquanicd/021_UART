@@ -1,22 +1,9 @@
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary 
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Chau Tran Vinh Lam
-// Email           : [contact removed]
-// Created Date    : 2026-09-26
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_uart_fifo
+// Description : - UART IP - Asynchronous FIFO.
+//               - Integrates with the SoC architecture (32-bit APB Bus).
 
-// Description     : 
-//    - UART IP - Asynchronous FIFO (Project FU3).
-//    - Integrates with the FU3 SoC architecture (32-bit APB Bus).
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version    Author                 Description
-// 2026-09-26   1.0        Chau Tran Vinh Lam   Initial creation.
-//------------------------------------------------------------------------------
 import m_vlsit_uart_package::*;
 module m_vlsit_uart_fifo #(
   parameter int DATA_WIDTH_FIFO = 8,

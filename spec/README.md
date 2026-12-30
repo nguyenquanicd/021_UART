@@ -8,7 +8,7 @@ README này dẫn tới các tài liệu đặc tả chính và giải thích ch
 
 ## Key specification documents / Tài liệu đặc tả chính
 
-- [LEGACY_CDC_IP_UART_Specification_v2.2.pdf](LEGACY_CDC_IP_UART_Specification_v2.2.pdf) — Detailed design specification and behavioral requirements. / Đặc tả thiết kế chi tiết và yêu cầu hành vi.
+- [UART interface and implementation overview](../README.md)
 
 ## CSR and register artifacts / Tài liệu CSR và thanh ghi
 

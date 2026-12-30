@@ -6,15 +6,15 @@ VCS           ?= vcs
 VERDI         ?= verdi
 SIMV       := $(BUILD_DIR)/simv
 # export UART_PATH=/home/lamctv/fu3/hw/rtl/ip/uart
-# export VCS_HOME=/opt/synopsys/vcs/X-2025.06
+# export VCS_HOME=tools/synopsys/vcs/X-2025.06
 SPYGLASS      ?= spyglass
 LINT_DIR      ?= ../lint
 LINT_PRJ      ?= lint.prj
 LINT_GOALS    ?= lint/lint_rtl
-TOP_MODULE    ?= m_legacy_uart_wrap
+TOP_MODULE    ?= m_vlsit_uart_wrap
 TOP_MODULE_TB ?= tb_uart_rx_resync
 DC            ?= dc_shell
-FORMALITY     ?= /opt/synopsys/fm/X-2025.06-SP4/bin/fm_shell
+FORMALITY     ?= tools/synopsys/fm/X-2025.06-SP4/bin/fm_shell
 LEC_SCRIPT    ?= ../lec/uart_apb_lec.tcl
 LEC_LOG       ?= ../lec/uart_apb_lec.log
 SYN_DIR       ?= ../syn
@@ -58,8 +58,8 @@ lec:
 	$(FORMALITY) -file $(LEC_SCRIPT) -output_log_file $(LEC_LOG) -overwrite
 
 del_w:
-	cp -rf ./emacs/m_legacy_uart_wrap.sv .
-	emacs --batch ./m_legacy_uart_wrap.sv -f verilog-batch-delete-auto
+	cp -rf ./emacs/m_vlsit_uart_wrap.sv .
+	emacs --batch ./m_vlsit_uart_wrap.sv -f verilog-batch-delete-auto
 
 build_w:
 	emacs --batch \
@@ -68,7 +68,7 @@ build_w:
 		--eval "(setq verilog-library-files '(\"$(UART_PATH)/logical/apb_uart.sv\"))" \
 		--eval "(setq verilog-library-extensions '(\".v\" \".sv\" \".svh\"))" \
 		--eval "(setq verilog-auto-read-includes t)" \
-		./m_legacy_uart_wrap.sv -f verilog-batch-auto
+		./m_vlsit_uart_wrap.sv -f verilog-batch-auto
 
 all_w: del_w build_w
 

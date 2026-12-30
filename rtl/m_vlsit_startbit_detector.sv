@@ -1,22 +1,9 @@
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary 
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Chau Tran Vinh Lam
-// Email           : [contact removed]
-// Created Date    : 2026-11-06
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_startbit_detector
+// Description : - UART IP - Start Bit Detector.
+//               - Integrates with the SoC architecture (32-bit APB Bus).
 
-// Description     : 
-//    - UART IP - Start Bit Detector (Project FU3).
-//    - Integrates with the FU3 SoC architecture (32-bit APB Bus).
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version    Author                 Description
-// 2026-11-06   1.0        Chau Tran Vinh Lam   Initial creation.
-//------------------------------------------------------------------------------
 module m_vlsit_start_detect (
   input  logic i_clk,
   input  logic i_rst_n,
